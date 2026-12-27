@@ -64,7 +64,7 @@ openmeet-platform and openmeet-api keep running for existing groups and still ge
 
 ## Who uses OpenMeet?
 
-300+ users across ~50 groups, including:
+About 1,200 accounts, and about 60 groups with two or more members, including:
 
 - [Kona Freethinkers](https://platform.openmeet.net/groups/kona-freethinkers-hi7lb1), a community discussion group
 - [Coast Riders Motorcycle Club](https://platform.openmeet.net/groups/coast-riders-motorcycle-club-roykjb), a motorcycle club
