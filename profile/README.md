@@ -10,11 +10,11 @@
 
 ## Where OpenMeet is going
 
-OpenMeet is moving onto [atmo](https://github.com/flo-bit/atmo-events), the open-source AT Protocol events app behind [atmo.rsvp](https://atmo.rsvp).
+**A new OpenMeet opens soon at [openmeet.net](https://openmeet.net).** [Read the announcement](https://openmeet.net/a-new-openmeet).
 
-In atmo, your events and RSVPs are records in your own AT Protocol account, on your PDS (personal data server). They are not locked in our database. Any AT Protocol app can read them, and you can take them with you. That is where we want OpenMeet to be.
+You will sign in with your AT Protocol account, and your posts, events and RSVPs are kept with it, not in our database. Other AT Protocol apps can use the same account, and you can take it with you.
 
-So we add what community organizers need to atmo itself, as pull requests to the upstream project. Each feature is then there for everyone who uses atmo, not only OpenMeet. Over time, atmo becomes the base that OpenMeet runs on.
+The new OpenMeet is based on open-source work from [atmo.foundation](https://atmo.foundation), who also make [atmo.rsvp](https://atmo.rsvp). We send what community organizers need upstream as pull requests to [atmo](https://github.com/flo-bit/atmo-events), so it is there for everyone who uses atmo, not only OpenMeet.
 
 **Added to atmo so far:**
 
@@ -25,7 +25,7 @@ So we add what community organizers need to atmo itself, as pull requests to the
 
 **Groups** were merged into atmo in December 2026, but are not switched on at atmo.rsvp yet. A group is its own AT Protocol account, with members, roles and members-only events. Groups follow the [Atmosphere Groups spec](https://tangled.org/atmospheregroups.org/spec) and the atproto [permissioned data proposal](https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data) (atproto spaces). Both are still changing.
 
-**If your group is on platform.openmeet.net,** nothing changes yet. The platform keeps running until groups work on atmo. We will post on Discord and Bluesky before anything moves.
+**If your group is on platform.openmeet.net,** you don't need to do anything now. It stays there until its organizer chooses to move it. The current site closes once the last groups have moved; there is no date yet. Past events and old chats do not move, and they are deleted when it closes. To ask us to save something, write to support@openmeet.net. To be one of the first groups to move, write to invite@openmeet.net.
 
 ---
 
@@ -49,7 +49,7 @@ openmeet-platform and openmeet-api keep running for existing groups and still ge
 
 | Repository | What it is |
 |------------|------------|
-| [flo-bit/atmo-events](https://github.com/flo-bit/atmo-events) | atmo, the events app OpenMeet is moving onto |
+| [flo-bit/atmo-events](https://github.com/flo-bit/atmo-events) | atmo, the events app behind atmo.rsvp |
 | [flo-bit/contrail](https://github.com/flo-bit/contrail) | The AT Protocol indexer that atmo runs on |
 
 ---
