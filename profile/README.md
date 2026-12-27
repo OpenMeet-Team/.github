@@ -23,7 +23,7 @@ So we add what community organizers need to atmo itself, as pull requests to the
 - Load more stays consistent with the first page
 - The event index and search stay up to date
 
-**Working on now: groups.** A group is its own AT Protocol account, with members, roles and members-only events. It follows the draft [opensocial.group](https://tangled.org/opensocial.group/proposal) standard and the atproto [permissioned data proposal](https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data) (atproto spaces). Both are still changing, so groups are not on atmo.rsvp yet. You can try them today on our demo network: [atmo.lighthouse.snowglobe.at](https://atmo.lighthouse.snowglobe.at).
+**Groups** were merged into atmo in December 2026, but are not switched on at atmo.rsvp yet. A group is its own AT Protocol account, with members, roles and members-only events. Groups follow the [Atmosphere Groups spec](https://tangled.org/atmospheregroups.org/spec) and the atproto [permissioned data proposal](https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data) (atproto spaces). Both are still changing.
 
 **If your group is on platform.openmeet.net,** nothing changes yet. The platform keeps running until groups work on atmo. We will post on Discord and Bluesky before anything moves.
 
@@ -79,7 +79,6 @@ openmeet-platform and openmeet-api keep running for existing groups and still ge
 | Area | How you can help |
 |------|------------------|
 | **Use it** | [Create a group](https://platform.openmeet.net), it's free. Or post an event on [atmo.rsvp](https://atmo.rsvp) with any AT Protocol account, such as Bluesky. |
-| **Try what's next** | Try groups on [the demo](https://atmo.lighthouse.snowglobe.at) and tell us what is missing |
 | **Feature ideas** | Tell us on [Discord](https://discord.gg/eQcYADgnrc) what your community needs |
 | **Spread the word** | Share OpenMeet, write about it, tell other organizers |
 | **Funding** | Help cover hosting (~$200/month) at [platform.openmeet.net/support](https://platform.openmeet.net/support) |
